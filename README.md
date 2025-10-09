@@ -21,8 +21,13 @@
 + [AEOTrade-Exchange](https://github.com/aeotrade/AEOTrade-Exchange "慧贸OS交换系统"):慧贸OS交换系统, 作为慧贸OS中各业务系统间信息传递，文件传递交换的后端支撑。
 + [AEOTrade-SmartContract](https://github.com/aeotrade/AEOTrade-SmartContract "智能合约"): 基于信贸链协议的智能合约实现，目前代码中的合约主要是基于长安链进行的测试, 通过智能合约可进行交易过程存证和分布式数据存储。
 + [AEOTrade-Deploy](https://github.com/aeotrade/AEOTrade-Deploy "部署说明"): 项目的部署方式说明，大家可以通过该项目完成慧贸OS开源版本的环境搭建与部署。
+
+# WTO电子商务协定与信贸链的mapping
+[Mapping of AEOTradeChain with WTO e-agreement.pptx](https://github.com/user-attachments/files/22795174/Mapping.of.AEOTradeChain.with.WTO.e-agreement.pptx)
+
 # 下一步计划
 联合权威机构，成立全球贸易科技联盟，融合国际高标准经贸规则和标准，建设“信贸链”开源社区，不断推进产业操作系统的迭代与升级，促进更多业务场景应用“信贸链”，推动“信贸链”成为全球数字贸易的通用基础设施。
+
 # 开源协议说明
 This software is licensed under the GNU Lesser General Public License (LGPL) version 3.0 or later. However, it is not permitted to use this software for commercial purposes without explicit permission from the copyright holder.
 If the above restrictions are violated, all commercial profits generated during unauthorized commercial use shall belong to the copyright holder. 
