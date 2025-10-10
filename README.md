@@ -23,7 +23,8 @@
 + [AEOTrade-Deploy](https://github.com/aeotrade/AEOTrade-Deploy "部署说明"): 项目的部署方式说明，大家可以通过该项目完成信贸OS开源版本的环境搭建与部署。
 
 # 信贸链：WTO电子商务协定的绝佳实践
-[Mapping of AEOTradeChain with WTO e-agreement.pptx](https://github.com/user-attachments/files/22795174/Mapping.of.AEOTradeChain.with.WTO.e-agreement.pptx)
+[Mapping.of.AEOTradeChain.with.WTO.e-agreement.pptx](https://github.com/user-attachments/files/22844701/Mapping.of.AEOTradeChain.with.WTO.e-agreement.pptx)
+
 
 # 下一步计划
 联合权威机构，成立全球贸易科技联盟，融合国际高标准经贸规则和标准，建设“信贸链”开源社区，不断推进产业操作系统的迭代与升级，促进更多业务场景应用“信贸链”，推动“信贸链”成为全球数字贸易的通用基础设施。
